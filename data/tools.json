@@ -17,6 +17,7 @@
     { "id": "chat", "name": "Chat & Assistants", "description": "General AI chat models and assistants" }
   ],
   "tools": [
+    {"id":"lobbyclip","name":"LobbyClip","description":"Create short AI duo videos from two photos of friends, couples or pets using one-time paid credits without a subscription.","url":"https://www.lobbyclip.com/","categories":["video"],"tags":["photo-to-video","duo-video","MP4"],"featured":false,"featuredType":null,"isNew":false,"releasedAt":"2026-10-10"},
     {
       "id": "cursor",
       "name": "Cursor",
